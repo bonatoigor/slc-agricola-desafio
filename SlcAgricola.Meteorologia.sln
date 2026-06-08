@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SlcAgricola.Meteorologia.Domain", "SlcAgricola.Meteorologia.Domain\SlcAgricola.Meteorologia.Domain.csproj", "{02884442-63A7-4529-A092-9478A155E0C2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SlcAgricola.Meteorologia.Application", "SlcAgricola.Meteorologia.Application\SlcAgricola.Meteorologia.Application.csproj", "{B7AB7FF1-38CA-42BF-9399-68CF23D69E3A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SlcAgricola.Meteorologia.Infrastructure", "SlcAgricola.Meteorologia.Infrastructure\SlcAgricola.Meteorologia.Infrastructure.csproj", "{AAC5F76B-AC59-429E-84D7-AA189A1621EB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SlcAgricola.Meteorologia.Api", "SlcAgricola.Meteorologia.Api\SlcAgricola.Meteorologia.Api.csproj", "{9BC8DCE2-42AB-4329-ACF6-0B498D5C21A4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SlcAgricola.Meteorologia.Tests", "SlcAgricola.Meteorologia.Tests\SlcAgricola.Meteorologia.Tests.csproj", "{F7416C22-6A6F-4DFA-901B-17DCC9EAA950}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{02884442-63A7-4529-A092-9478A155E0C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02884442-63A7-4529-A092-9478A155E0C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02884442-63A7-4529-A092-9478A155E0C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{02884442-63A7-4529-A092-9478A155E0C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B7AB7FF1-38CA-42BF-9399-68CF23D69E3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7AB7FF1-38CA-42BF-9399-68CF23D69E3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7AB7FF1-38CA-42BF-9399-68CF23D69E3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7AB7FF1-38CA-42BF-9399-68CF23D69E3A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AAC5F76B-AC59-429E-84D7-AA189A1621EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AAC5F76B-AC59-429E-84D7-AA189A1621EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AAC5F76B-AC59-429E-84D7-AA189A1621EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AAC5F76B-AC59-429E-84D7-AA189A1621EB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9BC8DCE2-42AB-4329-ACF6-0B498D5C21A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9BC8DCE2-42AB-4329-ACF6-0B498D5C21A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9BC8DCE2-42AB-4329-ACF6-0B498D5C21A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9BC8DCE2-42AB-4329-ACF6-0B498D5C21A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7416C22-6A6F-4DFA-901B-17DCC9EAA950}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7416C22-6A6F-4DFA-901B-17DCC9EAA950}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7416C22-6A6F-4DFA-901B-17DCC9EAA950}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7416C22-6A6F-4DFA-901B-17DCC9EAA950}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

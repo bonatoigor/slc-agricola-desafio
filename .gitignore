@@ -1,0 +1,21 @@
+# Pastas de Build do .NET
+[B|b]in/
+[O|o]bj/
+
+# Arquivos locais de IDEs (Visual Studio e VS Code)
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Arquivos de Log e Temporários
+*.log
+*.tmp
+*.bak
+
+# Pastas e arquivos do SO
+.DS_Store
+Thumbs.db
+
+# Ignorar o dump pesado
+Database/*.dump

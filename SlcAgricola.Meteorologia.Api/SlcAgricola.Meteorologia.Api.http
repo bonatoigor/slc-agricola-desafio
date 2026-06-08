@@ -1,0 +1,6 @@
+@SlcAgricola.Meteorologia.Api_HostAddress = http://localhost:5038
+
+GET {{SlcAgricola.Meteorologia.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
